@@ -21,7 +21,7 @@ const projectDetails = {
     mark: 'GMC',
     kicker: 'AGENTIC AI / VOICE TECHNOLOGY',
     title: 'GMC Experience Centre: AI-Powered Visitor Guide',
-    period: '2026 · GCIT, Thimphu, Bhutan',
+    period: 'Nov 10–12, 2026 · GCIT, Thimphu, Bhutan',
     role: 'AI Agent Developer · Show Me Your Agent Hackathon 2026',
     bullets: [
       'Built a conversational guide that helps visitors explore GMC and its experience-centre chambers through text and voice.',
@@ -38,7 +38,7 @@ const projectDetails = {
     mark: 'ACC / RAG',
     kicker: '02 / APPLIED AI / INFORMATION RETRIEVAL',
     title: 'RAG-Based AI Chatbot for ACC',
-    period: 'Completed',
+    period: 'Aug 2026 – Dec 2026',
     role: 'Backend developer · Anti-Corruption Commission',
     bullets: ['Built an on-premise retrieval-augmented assistant for authorized investigators.', 'Added OCR support for scanned records alongside text-based documents.', 'Returned source-cited answers to help users verify retrieved information.', 'Designed for local deployment; portfolio imagery contains no real or confidential records.'],
     skills: ['RAG', 'Information retrieval', 'Document processing', 'Backend development'],
