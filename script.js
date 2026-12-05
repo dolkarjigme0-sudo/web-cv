@@ -1,5 +1,22 @@
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.site-nav');
+const pageLoader = document.querySelector('#site-loader');
+if (pageLoader) {
+  const loaderStartedAt = performance.now();
+  const minimumDisplay = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 80 : 650;
+  let loaderReleaseQueued = false;
+  const releasePageLoader = () => {
+    if (loaderReleaseQueued) return;
+    loaderReleaseQueued = true;
+    window.setTimeout(() => {
+      pageLoader.classList.add('is-done');
+      window.setTimeout(() => pageLoader.remove(), 500);
+    }, Math.max(0, minimumDisplay - (performance.now() - loaderStartedAt)));
+  };
+  if (document.readyState === 'complete') releasePageLoader();
+  else window.addEventListener('load', releasePageLoader, { once: true });
+  window.setTimeout(releasePageLoader, 2500);
+}
 
 menuButton?.addEventListener('click', () => {
   const open = menuButton.getAttribute('aria-expanded') === 'true';
